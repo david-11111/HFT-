@@ -1,0 +1,6 @@
+[run]
+omit =
+    */metacog/marketdata/*
+    */metacog/marketmaking/*
+    *\\metacog\\marketdata\\*
+    *\\metacog\\marketmaking\\*

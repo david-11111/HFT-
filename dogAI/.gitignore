@@ -1,0 +1,5 @@
+data/
+config/secrets.json
+__pycache__/
+*.pyc
+

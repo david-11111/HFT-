@@ -1,0 +1,15 @@
+{
+    "meta": {
+        "version": 1,
+        "updated_at": 1767523185
+    },
+    "parameters": {
+        "symbol": "rb2405",
+        "lookback_period": 20,
+        "entry_threshold": 78954932440.06047,
+        "kill_switch": false
+    },
+    "risk_control": {
+        "kill_switch": true
+    }
+}

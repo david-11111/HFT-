@@ -1,0 +1,9 @@
+{
+  "modules": {
+    "daq_mic": ["m0.append_raw", "m0.read_index"],
+    "perception": ["m0.read_raw", "m0.read_index", "m1.append_obs", "m1.read_obs"],
+    "audit": ["m0.read_raw", "m0.read_index", "m1.read_obs", "m2.read_snapshot"],
+    "m2_world": ["m1.read_obs"],
+    "estimator": ["m1.read_obs", "m2.commit_update", "m2.read_snapshot"]
+  }
+}
